@@ -1,5 +1,5 @@
 .logo{
-    width: 100dvh;
+    width: 60dvh;
     margin: 0 auto;
     
 }
@@ -9,26 +9,87 @@ body{
     background-color: rgb(255, 255, 255);
 }
 
-div{
+
+  .flex-container {
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 20px;
-    background-color: chocolate;
+    flex-wrap: nowrap;
+    gap: 16px;
 }
 
-.container {
-  width: 300px;
-  align-items: center;
-}
-
-.btn-preenchido {
-  width: 100%;
-  padding: 10px;
-  background-color: hsl(36, 88%, 56%);
-  color: #fff;
+.item-1{
+  
+  width: 40%;
+  height: 4dvh;
+  background-color: cornflowerblue;
+ font-size: 30px;
+ color: #fff;
   border: none;
-  border-radius: 4px;
-  font-size: 16px;
-  cursor: pointer;
+  border-radius: 10px;
 }
+
+
+
+
+
+
+/* CSS */
+.btn-orange {
+  --bg-start: #ffb46b;
+  --bg-end:   #ff7a00;
+  --shadow:   0 6px 18px rgba(255,122,0,0.18);
+  width: 30dvh;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(180deg, var(--bg-start), var(--bg-end));
+  border: none;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform .14s ease, box-shadow .14s ease, opacity .14s ease;
+  user-select: none;
+  line-height: 1;
+  -webkit-tap-highlight-color: transparent;
+  
+}
+
+.btn-orange .btn-icon { 
+  fill: currentColor; 
+  opacity: 0.95;
+}
+
+/* Hover / focus / active */
+.btn-orange:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(255,122,0,0.22); }
+.btn-orange:active { transform: translateY(-1px); box-shadow: 0 6px 14px rgba(0,0,0,0.12); }
+.btn-orange:focus { outline: none; box-shadow: 0 0 0 4px rgba(255,154,51,0.22); }
+
+/* Estado desabilitado */
+.btn-orange[disabled],
+.btn-orange:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Links brancos e iluminados */
+a, a:visited {
+  color: #fff;
+  text-shadow: 0 0 8px #fff, 0 0 16px #ffb46b;
+  transition: text-shadow 0.2s, color 0.2s;
+}
+
+a:hover, a:focus {
+  color: #fff;
+  text-shadow: 0 0 16px #fff, 0 0 32px #ff7a00;
+  outline: none;
+}
+
+
